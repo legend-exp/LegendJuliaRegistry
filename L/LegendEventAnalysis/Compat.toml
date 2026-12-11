@@ -34,6 +34,8 @@ ArraysOfArrays = "0.6.5-0.6"
 
 ["0.1.3-0"]
 Unitful = "1.6.0-1"
+
+["0.1.3-0.3.5"]
 julia = "1.10.0-1"
 
 ["0.2-0"]
@@ -66,7 +68,13 @@ Dates = "1"
 Measurements = "2"
 Statistics = "1"
 
+["0.3.5"]
+LegendDataManagement = "0.6.21-0.6"
+
 ["0.3.5-0"]
 FillArrays = "1"
-LegendDataManagement = "0.6.21-0.6"
 PrecompileTools = "1"
+
+["0.3.6-0"]
+LegendDataManagement = "0.7"
+julia = "1.11.0-1"
